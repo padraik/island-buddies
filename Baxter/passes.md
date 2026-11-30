@@ -1,5 +1,5 @@
 # ISLAND FUND -- PASS TRACKER
-*Updated every Monday when the week folder resets. Baxter reads this alongside positions.md. Last un-stalened Nov 23, 2026 (VM EVENING 1; see the WEEK LOG row); before that Nov 16, Nov 9, Nov 2, Oct 26, Oct 19, Oct 12, Oct 5 -- previous Sep 7. Header corrected Oct 7: it still said Sep 7 after the Oct 5 pass.*
+*Updated every Monday when the week folder resets. Baxter reads this alongside positions.md. Last un-stalened Nov 30, 2026 (VM EVENING 1; see the WEEK LOG row); before that Nov 23, Nov 16, Nov 9, Nov 2, Oct 26, Oct 19, Oct 12, Oct 5 -- previous Sep 7. Header corrected Oct 7: it still said Sep 7 after the Oct 5 pass.*
 
 ---
 
@@ -42,6 +42,7 @@ Each entry lists the specific conditions for "Create New Pitch" and "Stop Watchi
 | -- | Nov 23, 2026 | Monday EVENING 2 (VM), not an un-stalening | -- | -- | 25 band B returning parks moved, median-first. 13 killed R6 structural (MDU, TSLX, NLY, BANC, KT, SLM, BTU, IRT, HBAN, NRIX, IREN 7.7%, BXMT, FLG). 11 killed at the chain or the R4 screen: CLBT and HAPN pass R6 at mid only (thin books), MBUU, UTI, AORT, AIP, GLXY, MIR on R6, ADNT R4+R6, ATS and DKNG R4 at the screen. **TAL $10C Feb19 added to Keep Watching, real-money doc written**: R1-R6 pass at the ask (0.55 / 0.70, +10.2% vs 14.0% cap, ask under the $0.716 line), spread 24%. Blocks: R7 OI 177 and floor dating. Log: `week-09/research/screening_log_nov23_evening2.md`. |
 | -- | Nov 23, 2026 | Monday EVENING 3 (VM), not an un-stalening | -- | -- | TAL floor dating: gate met (tool low $11.50 refreshed Nov 1, post-print; MS $12 Overweight event-dated after the Oct 29 miss; addendum A in the doc). R7 OI still 177. Re-sweep of prints Feb 13 - Mar 31 (bands A + B): 403 rows, 16 never worked: 8 killed R3/R4 at the screen (HPP, AGRO, NVAX, AIIR, CIG.C, GDOT, AAUC, PGEN), 7 killed R6 structural (GENI, CCEC, PBR.A, KYIV, CMCL, MGTX, KOPN 7.6%), NESR killed at the chain (R6 + R7 spread). OWL, LADR killed R6 structural; LBRT, CX skipped on stale stamps. Log: `week-09/research/screening_log_nov23_evening3.md`. |
 | -- | Nov 24, 2026 | Tuesday EVENING 1 (VM), not an un-stalening | -- | -- | **TAL moved to Stopped Watching (R1)**: Tuesday close ~$9.939 (last regular trade 3:59:57pm; every print in the final 5 minutes $9.93-9.95) = 0.253 on the $8.95-$12.86 closing range, over the $9.93 line. Its own Stop trigger fired. Low-IV hunt: new preview scan (bands A+B, $3-15, prints Jan 15 - Mar 31, R1 < 0.25) = 305 rows, 48 under 50% IV; 36 rated: 16 no coverage, 8 R3 (CCAP, CGBD, NMFC, HUN, ARR, MSDL, FSK, CCU), TME R4 proxy, CX stale stamp (2020); 10 passed, 3 already dead R6 (RITM, DX, ECVT), ELE parked (2 prints), 6 killed R6 structural (MNSO 5.5%, JBS 4.2%, SLRC 3.3%, AVBP 3.1%, STWD 1.7%, UMH 1.2%). Log: `week-09/research/screening_log_nov24_evening1.md`. |
+| -- | Nov 30, 2026 | Monday un-stalening (VM EVENING 1) | -- | -- | 7 days since Nov 23. **NIO -> Stop Watching** (its Mon Nov 30 3:35pm line passed; gate never opened). **COUR $3.71 -> Keep Watching** ($3C May21 0.80 / 1.35, spread 51%, ask over the lock). No new pitches. Same run: eight Jan 15 - Mar 31 scans re-run on Monday's close, 8 never-worked names, all killed (R3 PLPC, ITRN, WERN, GDRX; R6 structural VOXR, SAIA, UGI, AX). **CHRW** crossed its R1 line ($143.675, 0.244) and died at the chain: no Mar19, every Apr16 BE over the $145 low (R4), OI 0-35 (R7). Log: `week-09/research/screening_log_nov30_evening1.md`. |
 
 ---
 
@@ -334,8 +335,8 @@ Passes where the original decision still stands but the catalyst window is open.
 | Nov 16 (VM EVENING 1) | $4.715 | -49.0% | **$4-5 condition met.** Q3 reported Nov 12 AM (EPS -0.10 vs -0.10), so the Dec18 $8C doc is spent. Next print is Q4 Mar 22 AM (f), LY Mar 23: later + 21 = Apr 13, so the contract is **Apr16**. 11/0/0, low $13. Second condition (an earnings setup with a usable chain) waits on spring OI. | Keep Watching (December park, Apr16) |
 | Nov 23 (VM EVENING 1) | $4.03 | -56.4% | Apr16 has OI now (3,443-9,127), but R6 is structural. Prints (6 AM, last 7): -2.2 / +25.1 / +19.1 / +8.3 / +26.5 / -8.8 / -7.2, median 8.8%, cap 13.2%. $4C 0.81 / 1.39 (BE $5.39, +33.7%, spread 53%); $5C 0.12 / 1.13; $6C 0.40 / 0.43 (OI 9,127, BE $6.43, +59.6%). Ratio 0.33. 10/0/0 (was 11), low $13, no stamp. | **Stopped Watching (R6)** |
 
-### NIO (NIO Inc., ADR) -- added Nov 17, 2026 (VM EVENING 1)
-**Status:** Keep Watching
+### NIO (NIO Inc., ADR) -- added Nov 17, 2026 (VM EVENING 1) -- STOPPED WATCHING (Nov 30 un-stalening): its own Stop line, Mon Nov 30 3:35pm (the ramp line for the Dec 1 AM print), passed with the floor gate still shut.
+**Status:** STOPPED WATCHING (Nov 30)
 **Last checked:** Nov 17, 2026 | **Pass date:** Nov 17, 2026 (the Dec18 doc was never bought, then died on R2 at PREMARKET)
 **Pass reason:** The real-money doc (`week-09/research/research_NIO_dec18.md`) sat behind a shut floor gate from Nov 9 to Nov 17: the lowest target ($3.6996) has no source dated after the slide. On Nov 17 NIO set Q3 for Tue Dec 1, which put Dec 1 + 21 = Dec 22 past the Dec 18 expiry, so the doc is dead on Rule 2.
 **Conviction at pass:** Would not score (floor gate shut) | **Stock price at pass:** $2.81 close (AH $2.83)
@@ -349,6 +350,7 @@ Passes where the original decision still stands but the catalyst window is open.
 |------|-------------|----------------|-------|----------|
 | Nov 17 (VM EVENING 1) | $2.81 | -- | 6-K quoted from EDGAR (acc. 0001104659-26-128778; `week-09/research/nio_6k_nov17.md`). 16/7/1, low $3.6996, high $8.8549, `updated_at` 2026-11-17 01:00Z (refresh, same low). Floor gate shut. | Keep Watching |
 | Nov 23 (VM EVENING 1) | $2.56 | -8.9% | Monday un-stalening. 16/7/1, low $3.6963, stamp still 2026-11-18 00:55Z: gate shut. No Stop trigger yet (Mon Nov 30 3:35pm). | Keep Watching |
+| Nov 30 (VM EVENING 1) | $2.90 | +3.2% | Stop line Mon Nov 30 3:35pm passed. 16/7/1, low $3.7036, stamp still 2026-11-18 00:55Z: the gate never opened. Q3 prints Tue Dec 1 AM. | **Stop Watching** |
 
 ### DOCN (DigitalOcean) -- added Nov 20, 2026 (VM EVENING 2) -- STOPPED WATCHING (Nov 23 un-stalening): closed $78.97 (+18.3% Monday), above the ~$77.70 bottom-quartile line (R1 0.259 on the 252-day close range). Its own Stop trigger fired.
 **Status:** Stopped Watching
@@ -369,7 +371,7 @@ Passes where the original decision still stands but the catalyst window is open.
 
 ### APPS (Digital Turbine) -- added Nov 21, 2026 (VM SATURDAY) -- STOPPED WATCHING (Nov 23 un-stalening): closed $6.37 (+11.0% Monday), above the ~$5.89 line (R1 0.288 on the $2.74-$15.335 range). Its own Stop trigger fired. The floor gate never opened.
 **Status:** Stopped Watching
-**Last checked:** Nov 23, 2026 | **Pass date:** Nov 21, 2026 (never pitched)
+**Last checked:** Nov 30, 2026 | **Pass date:** Nov 21, 2026 (never pitched)
 **Pass reason:** The biggest print-mover in the fund's records: median earnings-day move **35.8%** over the last 7 prints (+56.8 / -14.5 / +23.1 / -5.1 / +38.9 / +38.5 / -35.8), so the R6 cap is 53.7%. The stock fell from $11.30 to $5.74 (-49%) after the Nov 9 PM print. R1 0.238 (intraday 52-week range $2.74-$15.335). R2: fiscal Q3 (Dec quarter, a 10-Q) Feb 2 PM (f), last year Feb 3, so Mar19 clears by 24 days. R3 6/0/0. **The Mar19 $7C** (0.75 / 0.95, IV 96%) needs +38.5% at the ask, which passes R6 by 15 points. Three things block it. **Floor gate:** the $15 low target has no `updated_at` stamp, and one search (Nov 21) found no Buy target dated after the Nov 10 drop, only old cuts. A $15 low on a $5.74 stock reads as a pre-drop number. **R7:** OI 192 (needs 250); spread 23.5% passes. **R5:** $0.95 is over the 3.5/5 line ($0.716), and revisions can't be verified on this machine, which caps the play at 3.5/5. The $8C (0.45 / 0.75, OI 555) is no way out: $0.75 is also over the R5 line, its spread is 50%, and it needs +52.6% (R6 passes by 1.1 points).
 **Conviction at pass:** Would not score (floor gate) | **Stock price at pass:** $5.735 close
 **Catalyst date:** fiscal Q3 FY27, tool **Feb 2 2027 PM** `verified: false`; last year Feb 3 PM. Ramp line before an announcement: Mon Feb 1 3:35pm.
@@ -415,6 +417,7 @@ Passes where the original decision still stands but the catalyst window is open.
 |------|-------------|----------------|-------|----------|
 | Nov 21 (VM SATURDAY) | $3.43 | -- | First look since the Oct 28 ramp sell. Log: `week-09/research/screening_log_nov21_saturday.md`. | Keep Watching |
 | Nov 23 (VM EVENING 1) | $3.63 | +5.8% | $3C May21 **0.80 / 1.15** (OI 3,015, IV 62%): BE at ask $4.15, needs +14.3% (passes R6, cap 20.4%), under the $4.50 low. Spread widened to 35.9% (R7 fails worse), ask $1.15 over the $1.00 lock and the $0.716 line. $4C 0.40 / 0.55 (BE $4.55 > $4.50 low: R4 fails). 6/6/0, low $4.50, no stamp. R1 ~0.04. | Keep Watching |
+| Nov 30 (VM EVENING 1) | $3.71 | +8.2% | $3C May21 **0.80 / 1.35** (OI 3,015, IV 69%): BE at ask $4.35 vs $4.50 low (R4 by $0.15), needs +17.3% (R6 passes, cap 20.4%). Spread **51%** (R7 fails worse), ask over the $1.00 lock and the $0.716 line. 6/6/0, low $4.50, no stamp. R1 ~0.06. | Keep Watching |
 
 ---
 
