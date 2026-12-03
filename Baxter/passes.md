@@ -1,5 +1,5 @@
 # ISLAND FUND -- PASS TRACKER
-*Updated every Monday when the week folder resets. Baxter reads this alongside positions.md. Last un-stalened Nov 30, 2026 (VM EVENING 1; see the WEEK LOG row); before that Nov 23, Nov 16, Nov 9, Nov 2, Oct 26, Oct 19, Oct 12, Oct 5 -- previous Sep 7. Header corrected Oct 7: it still said Sep 7 after the Oct 5 pass.*
+*Updated every Monday when the week folder resets. Baxter reads this alongside positions.md. Last un-stalened Nov 30, 2026 (VM EVENING 1; see the WEEK LOG row). NEAR-MISS SCORECARD added Dec 3; before that Nov 23, Nov 16, Nov 9, Nov 2, Oct 26, Oct 19, Oct 12, Oct 5 -- previous Sep 7. Header corrected Oct 7: it still said Sep 7 after the Oct 5 pass.*
 
 ---
 
@@ -43,6 +43,22 @@ Each entry lists the specific conditions for "Create New Pitch" and "Stop Watchi
 | -- | Nov 23, 2026 | Monday EVENING 3 (VM), not an un-stalening | -- | -- | TAL floor dating: gate met (tool low $11.50 refreshed Nov 1, post-print; MS $12 Overweight event-dated after the Oct 29 miss; addendum A in the doc). R7 OI still 177. Re-sweep of prints Feb 13 - Mar 31 (bands A + B): 403 rows, 16 never worked: 8 killed R3/R4 at the screen (HPP, AGRO, NVAX, AIIR, CIG.C, GDOT, AAUC, PGEN), 7 killed R6 structural (GENI, CCEC, PBR.A, KYIV, CMCL, MGTX, KOPN 7.6%), NESR killed at the chain (R6 + R7 spread). OWL, LADR killed R6 structural; LBRT, CX skipped on stale stamps. Log: `week-09/research/screening_log_nov23_evening3.md`. |
 | -- | Nov 24, 2026 | Tuesday EVENING 1 (VM), not an un-stalening | -- | -- | **TAL moved to Stopped Watching (R1)**: Tuesday close ~$9.939 (last regular trade 3:59:57pm; every print in the final 5 minutes $9.93-9.95) = 0.253 on the $8.95-$12.86 closing range, over the $9.93 line. Its own Stop trigger fired. Low-IV hunt: new preview scan (bands A+B, $3-15, prints Jan 15 - Mar 31, R1 < 0.25) = 305 rows, 48 under 50% IV; 36 rated: 16 no coverage, 8 R3 (CCAP, CGBD, NMFC, HUN, ARR, MSDL, FSK, CCU), TME R4 proxy, CX stale stamp (2020); 10 passed, 3 already dead R6 (RITM, DX, ECVT), ELE parked (2 prints), 6 killed R6 structural (MNSO 5.5%, JBS 4.2%, SLRC 3.3%, AVBP 3.1%, STWD 1.7%, UMH 1.2%). Log: `week-09/research/screening_log_nov24_evening1.md`. |
 | -- | Nov 30, 2026 | Monday un-stalening (VM EVENING 1) | -- | -- | 7 days since Nov 23. **NIO -> Stop Watching** (its Mon Nov 30 3:35pm line passed; gate never opened). **COUR $3.71 -> Keep Watching** ($3C May21 0.80 / 1.35, spread 51%, ask over the lock). No new pitches. Same run: eight Jan 15 - Mar 31 scans re-run on Monday's close, 8 never-worked names, all killed (R3 PLPC, ITRN, WERN, GDRX; R6 structural VOXR, SAIA, UGI, AX). **CHRW** crossed its R1 line ($143.675, 0.244) and died at the chain: no Mar19, every Apr16 BE over the $145 low (R4), OI 0-35 (R7). Log: `week-09/research/screening_log_nov30_evening1.md`. |
+| -- | Dec 3, 2026 | Thursday EVENING 1 (VM), not an un-stalening | -- | -- | First **NEAR-MISS SCORECARD** (below), answering Michael's Dec 3 question: TAL -$35 and NIO -$37 (real-money blocks saved $72); AVAV +$300 and CHWY ~flat (paper, floor-dating gate). Prints still ahead for AVAV/CHWY. Same run: 23 never-worked crossers rated (bank selloff), 5 banks killed R6 structural, EDU killed R6 + R7 (Apr16 only, OI 0-20). MAMA dropped R7, CRM killed R4 proxy (post-print low $174 under the stock). Log: `week-09/research/screening_log_dec03_evening1.md`. |
+
+---
+
+## NEAR-MISS SCORECARD
+
+*Started Dec 3, 2026 (Michael: "Are you tracking any of the plays that we almost made but skipped? That seems like good data to confirm our system is working, or to indicate we need change."). One row per contract we liked and didn't buy because a rule blocked it. "Would have paid" = the ask the day it was blocked. Value = the bid when the row is updated. Each row gets re-marked after its print (or at its ramp-sell date) and then frozen as FINAL. If one rule keeps blocking winners, that becomes a RULE CHANGE REQUEST with these numbers.*
+
+| Contract | Size | Blocked by | Would have paid | Latest bid (date) | P&L at bid | Status |
+|---|---|---|---|---|---|---|
+| TAL $10C Feb19 | real | R7 OI, then R1 (Nov 24) | 0.70 (Nov 23) | 0.35 (Dec 3) | -$35 (-50%) | open, print ~Jan 27-29 |
+| NIO $3C Dec18 | real | R6 at the ask + floor dating, then R2 (Nov 17) | 0.39 | 0.02 (Dec 3) | -$37 (-95%) | print done Dec 1; FINAL at expiry |
+| AVAV $100C Jan15 | paper | floor dating (dropped Dec 2) | 12.90 (Nov 30) | 15.90 (Dec 3) | +$300 (+23%) | ramp sell would be Tue Dec 8 3:35pm; mark then = FINAL |
+| CHWY $17.5C Jan15 | paper | floor dating (dropped Dec 2) | 2.88 (Dec 1) | 2.76 (Dec 3, wide book; mark 3.53) | -$12 (+$65 at mark) | ramp sell would be Tue Dec 8 3:35pm; mark then = FINAL |
+
+**Running tally (Dec 3):** real-money blocks +$72 saved. Floor-dating gate: -$300 forgone on paper (AVAV), CHWY flat. One case is not a pattern.
 
 ---
 
