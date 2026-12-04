@@ -221,6 +221,17 @@ Paper book at the bid: open **-$3,155** on 9 positions, plus realized BA -$115, 
 
 Paper book at the bid: open **-$4,425** on 9 positions, plus realized BA -$115, LVS +$52, CMG -$123 = **-$4,611** on $18,438 ever deployed (-25.0%). Today lost **$1,270**: BURL -$450 (stock -2.0%, and the closing spread opened to 28% of mid, so the bid overstates it), TMUS -$260, AVGO -$165, APP -$140 (closing spread 34% of mid again), FSLR -$100, NRG -$80, BABA -$70, CAVA -$30; MSTR +$25. **TMUS fell 7.7% ($158.79 -> $146.61) with its print five days out** (Wed Oct 28 PM, verified, `actual: null`); the tool's ratings didn't move (27/4/0, low $169), so Rule 4 holds on paper, but the cause is unread (daytime runs don't search) and the stock is now 12.7% under the $165.20 BE against an 8.95% R6 cap. EVENING 1 should read the drop before Tuesday's 3:35pm ramp sell. No Rule 4 floor moved on any of the nine. Next paper ramp deadline: **TMUS Tue Oct 27 3:35pm**, then FSLR Wed Oct 28, MSTR Thu Oct 29.
 
+**Marks (WRAP Fri Dec 4, close, at the bid; quotes 3:59pm ET):**
+
+| Contract | Bid / ask | Stock | Paper P&L at bid | Rule 4 low vs BE | Ramp-sell deadline |
+|---|---|---|---|---|---|
+| GOOGL $200C Mar19 | 88.00 / 91.55 (OI 448, vol 3, IV 47.5%, delta 0.94; spread 4.0% of mid) | **$285.29 (-2.2% vs the official $291.71)**, AH $285.36 | **+$205** | Tool $300 (63/9/0, stamp Nov 7, unchanged) vs $285.95, holds | Tue Feb 2 2027 3:35pm (Q4 Wed Feb 3 PM, `verified: false`, re-pulled) |
+| NOW $70C Mar19 | 19.30 / 21.00 (OI 381, vol 10, IV 66.3%, delta 0.77; spread 8.4% of mid) | **$84.46 (-3.7% vs the official $87.75)**, AH $84.41 | **-$810** | **Tool low $100 -> $80** (44/4/1 unchanged, stamp still Oct 29) vs $97.40: **UNNAMED, see note** | Tue Jan 26 2027 3:35pm (Q4 Wed Jan 27 PM, `verified: false`, re-pulled) |
+
+Paper book at the bid: open **-$605** on 2 positions, plus realized **-$453** (13 closes) = **-$1,058** on $30,163 ever deployed (-3.5%), **-$760 on the day** (GOOGL -$540, NOW -$220). GOOGL slipped under its BE: $285.29, $0.66 under $285.95. NOW's third straight down day ($90.58 Tue -> $84.46, -6.8% in three sessions), now $12.94 under BE.
+
+*NOW Rule 4 note (WRAP Fri Dec 4):* the tool's low target went **$100 -> $80**, under the $97.40 BE, with the counts unchanged (44/4/1) and the stamp still reading Oct 29 (stamps have been unreliable before: BURL Nov 10). The doc's EXIT PLAN (`research_NOW_paper.md`) splits it: a Buy-rated low under $97.40 closes at that run's bid; a Hold or Sell low "gets named before anything is sold." Counts didn't move, so no Buy became a Hold, which leans toward the one Sell (the doc already flagged KeyBanc $85 as the likely Sell), but that's a guess. Daytime runs don't search (standing order Oct 21), so WRAP can't name it. **Not closed here.** EVENING 1 tonight names the $80 with one search: if it's Buy-rated, NOW closes at today's 3:59pm closing bid **19.30 = -$810**; if Hold or Sell, it stays open and the floor of record stays the lowest named Buy. Same shape as BURL/CMG/BA, except those had a Buy count drop that settled it without a name.
+
 **Marks (WRAP Thu Dec 3, close, at the bid; quotes 3:59pm ET):**
 
 | Contract | Bid / ask | Stock | Paper P&L at bid | Rule 4 low vs BE | Ramp-sell deadline |
