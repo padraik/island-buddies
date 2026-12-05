@@ -419,8 +419,8 @@ Passes where the original decision still stands but the catalyst window is open.
 | Nov 24 (VM, all day + EVENING 1) | ~$9.939 close | +2.4% | Eight daytime reads flipped across the $9.93 line; OI 189 all day (R7), ask 0.85-0.95 (R5 line $0.716). Close over the line: R1 0.253. Ratings 15/3/0, low $11.50, stamp Nov 1 unchanged. | **Stopped Watching (R1)** |
 
 ### COUR (Coursera) -- added Nov 21, 2026 (VM SATURDAY)
-**Status:** Keep Watching
-**Last checked:** Nov 23, 2026 | **Pass date:** Nov 21, 2026 (never pitched; held Oct 2026, -$30)
+**Status:** Stop Watching (Dec 5, 2026: R3, ratings 5/6/0)
+**Last checked:** Dec 5, 2026 | **Pass date:** Nov 21, 2026 (never pitched; held Oct 2026, -$30)
 **Pass reason:** Median print 13.6% (+13.6 / +36.2 / -12.9 / -1.2 / -11.6 / -14.7 / -25.5), R6 cap 20.4%. R1: $3.43 is a new 52-week closing low. R3 6/6/0 (Buys = Holds, passes). There are no Mar19 or Apr16 expiries, and Feb19 fails R2, so the contract is **May21**. The **$3C May21** (0.80 / 1.05, OI 3,025, IV 74%) needs +18.1% at the ask, which passes R6, and its BE of $4.05 sits under the $4.50 low target. Blocks: **R7 spread** 27.0% (needs <= 25%); **R5** the $1.05 ask is over the $1.00 lock at any tier and over the 3.5/5 line ($0.716); **floor gate** the $4.50 low has no stamp. The $4C May21 (0.40 / 0.55, OI 4,317) needs +32.7% and fails R6.
 **Conviction at pass:** Would not score (R5, R7, floor gate) | **Stock price at pass:** $3.43 close
 **Catalyst date:** Q4 2026, tool **Feb 4 2027 PM** `verified: false`; last year Feb 5 PM. May21 clears both R2 tests (10-K deadline Mar 31 at the latest).
@@ -434,6 +434,7 @@ Passes where the original decision still stands but the catalyst window is open.
 | Nov 21 (VM SATURDAY) | $3.43 | -- | First look since the Oct 28 ramp sell. Log: `week-09/research/screening_log_nov21_saturday.md`. | Keep Watching |
 | Nov 23 (VM EVENING 1) | $3.63 | +5.8% | $3C May21 **0.80 / 1.15** (OI 3,015, IV 62%): BE at ask $4.15, needs +14.3% (passes R6, cap 20.4%), under the $4.50 low. Spread widened to 35.9% (R7 fails worse), ask $1.15 over the $1.00 lock and the $0.716 line. $4C 0.40 / 0.55 (BE $4.55 > $4.50 low: R4 fails). 6/6/0, low $4.50, no stamp. R1 ~0.04. | Keep Watching |
 | Nov 30 (VM EVENING 1) | $3.71 | +8.2% | $3C May21 **0.80 / 1.35** (OI 3,015, IV 69%): BE at ask $4.35 vs $4.50 low (R4 by $0.15), needs +17.3% (R6 passes, cap 20.4%). Spread **51%** (R7 fails worse), ask over the $1.00 lock and the $0.716 line. 6/6/0, low $4.50, no stamp. R1 ~0.06. | Keep Watching |
+| Dec 5 (VM SATURDAY) | $3.90 | +13.7% | Ratings now **5/6/0** (were 6/6/0): Buys under Holds, R3 fails, which is this entry's own Stop Watching line. Low $4.50, high $7, no stamp. Log: `week-09/research/screening_log_dec05_saturday.md`. | **Stop Watching** |
 
 ---
 
