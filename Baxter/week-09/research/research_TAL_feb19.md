@@ -1,6 +1,8 @@
 # TAL $10C Feb19 2027: RESEARCH FILE (real-money doc, GATED)
 *Mon Nov 23, 2026, 8:00pm ET (VM EVENING 2). All numbers pulled this run. Option quotes are Monday's 3:59pm closing quotes; the stock is Monday's official close.*
 
+**Status update, Mon Dec 7 6:00pm ET (EVENING 1): RE-OPENED (addendum D).** Close $9.40 (R1 0.115), OI 493, ask 0.60 under the $0.716 line, R6 +12.8% vs 14.0%. **One gate left: R7 spread, 28.6% at the close (needs <= 25%).** OPEN Tue Dec 8 re-checks live and writes addendum E before any order.
+
 **Status update, Mon Nov 23 10:00pm ET (EVENING 3): floor gate MET (addendum A below). One gate left: R7 OI (177 at Monday's close, needs 250).** A buy still needs the OPEN-run live addendum (gate list at the bottom), committed before the order.
 
 **Original status: DOC WRITTEN, NOT BUYABLE.** Two gates: **R7 open interest is 177** (needs 250), and the **Tab 6 floor dating is unconfirmed** (the tool's $11.50 low may be Citi's Neutral, and no Buy-rated target has a date on it yet). Everything else passes on live numbers, including R5 and R6 at the ask. It's the first sub-$0.72 contract to clear R6 at the ask since COUR in October.
@@ -126,6 +128,41 @@ If those land: buy limit at mid, step toward the ask at most twice, never above 
 - The other gates never opened anyway: **R7 OI 189** all day (needs 250), **R5** ask 0.85-0.95 at every run vs the $0.716 line. The spread did tighten to 19% at 3:35pm, the only time it passed.
 - Ratings unchanged at 15 / 3 / 0, low $11.50, stamp Nov 1. Earnings FQ3 Thu Jan 28 AM (f), unchanged.
 - **What would re-open it:** a fresh screen from scratch (not a Keep Watching revive): close back under ~$9.92, OI >= 250, ask under that day's R5 line. The doc stays as the record and the template for the low-IV setup (37.5% IV against a 9.3% median print, ratio 1.29).
+
+## ADDENDUM D (Mon Dec 7, EVENING 1, 6:00pm ET): RE-OPENED BY A FRESH SCREEN. EVERY RULE PASSES ON MONDAY'S CLOSE EXCEPT THE R7 SPREAD (28.6%).
+
+*Found during the Monday passes.md review, when the near-miss scorecard row was re-marked. All Robinhood numbers pulled this run (23:00-23:20 UTC). Option and stock quotes are Monday's 3:59-4:00pm closing quotes. One web search.*
+
+Addendum C's re-open conditions, checked one by one: close under ~$9.92 (**yes, $9.40**), OI >= 250 (**yes, 493**), ask under the R5 line (**yes, 0.60 vs $0.716**). So it gets the full screen again:
+
+| Rule | Monday Dec 7 close | Result |
+|---|---|---|
+| R1 | $9.40 on the $8.95 (Jun 25) - $12.86 (Oct 9) closing range = **0.115** (line $9.93) | PASS |
+| R2 | FQ3 **Thu Jan 28 2027 AM, `verified: false`** (unchanged); LY Jan 29 AM. Later date Jan 29 + 21 = Feb 19 = expiry. 6-K filer, both dates present. Quarter not reported (last actual is FQ2, Oct 29). | PASS, still zero days of cushion |
+| R3 | **15 / 3 / 0** (unchanged) | PASS |
+| R4 | Low **$11.50**, stamp Nov 1 (unchanged) vs BE at the ask **$10.60**: $0.90 over. MS $12 Overweight (addendum A, after the Oct 29 miss) is 39 days old; it ages out of the 60-day window ~Dec 28. | PASS (dating: addendum A, weaker kind) |
+| R5 | Ask **0.60** vs line 10% x $715.96 / 100 = **$0.716** | PASS, $0.116 of room |
+| R6 | BE at the ask $10.60 / $9.40 = **+12.8%** vs cap **14.0%** (median 9.3%, same five prints). At mid 0.525: +11.97%. Max ask = 1.140 x 9.40 - 10 = **$0.716**. | PASS |
+| R7 | OI **493** (was 177-189). Spread 0.45 / 0.60 = 0.15 on a 0.525 mid = **28.6%** | **FAIL on the closing quote (needs <= 25%)** |
+
+Contract: TAL $10C Feb19 `447f04ca-cc3c-40fe-9313-399d0d116910`, IV 43.9%, delta 0.43, vol 0 Monday. Stock $9.40 (+3.2% vs Friday's $9.11; low close of the drift was $9.11 Dec 4).
+
+**What moved since Nov 24:** the stock drifted $9.94 -> $9.11 (-8.4%) over eight sessions, then bounced to $9.40. Tonight's one search found no new cut and no news to explain the drift: the summaries show the same targets as Nov 23 ($11.50 low, $20 high, JPM Overweight raised to $16.50, BofA $12.50 Buy). The ratings record is untouched (stamp Nov 1). OI built from 189 to 493.
+
+**The meeting, short re-run (the Nov 23 meeting above still stands for this exact contract):**
+- **Bearxter:** It fell another 8% after the floor you dated. Tab 6 says the floor has to come after the decline. And R2 still has zero days of cushion.
+- **Prime:** The floor dates after the decline that made the setup (Oct 9 - Oct 29, $12.86 -> ~$10). The Nov drift was 8% on no news I can find, and nobody cut. If OPEN's ratings record shows a lower low, a new stamp, or a Buy count drop, the buy is off. R2 is the same as Nov 23 and it's handled by the ramp sell (Jan 27) coming before either date.
+- **Calxter:** Better than Nov 23. BE is $10.60 instead of $10.70, and the needed move is 12.8% vs a 14.0% cap.
+- **Macxter:** China education, one ADR, $60 of risk. Same as before.
+- **Verdict:** buyable at OPEN if the live book is 25% wide or tighter. Conviction unchanged, **3.5/5, low end** (revisions unverified, R2 on the line, floor dating the weaker kind).
+
+**Sizing (Tab 3 and Rule 5 on reserve $715.96):** 3.5/5 standard 8% = $57.28, which buys zero contracts at $0.60. Tab 3's minimum is 1, and one contract ($60.00) is under the Rule 5 tier top (10% = $71.60) and hard limit 7 (20% of fund = $143.19). **1 contract.**
+
+**Exit plan (unchanged from above):** ramp sell **Wed Jan 27 2027 3:35pm ET** (moves when TAL announces; an announced date after Jan 29 fails R2 and sells next run). Single contract, so no ladder; at +150% with >7 days to the print, write hold-vs-sell the same day, default sell. Rule 4 exit: any Buy-rated low under BE $10.60 = same-day exit. Never into expiry: last sale Thu Feb 18 2027.
+
+**What OPEN (Tue Dec 8) has to do before any order:** re-pull the stock, the contract quote, ratings and earnings; write addendum E with every row above re-passed on those live numbers (**spread <= 25% of mid**, ask <= that day's R5 line on that day's spendable, R6 needed move <= 14.0%, R1 <= 0.25, R2 unchanged, ratings 15/3/0 low $11.50 or better); commit and push it; then review_option_order, buy 1 at mid, step toward the ask at most twice, never above the line. If the spread is wide at OPEN, every MIDDAY run re-checks it (the Nov 24 spread was 19% at 3:35pm).
+
+**Source (addendum D search):** [TipRanks/The Fly, BofA $12.50](https://www.tipranks.com/news/the-fly/tal-education-price-target-lowered-to-12-50-from-14-90-at-bofa), [stockanalysis.com ratings](https://stockanalysis.com/stocks/tal/ratings/) (not read; no browser).
 
 ## GLOSSARY
 
