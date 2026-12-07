@@ -224,6 +224,16 @@ Paper book at the bid: open **-$3,155** on 9 positions, plus realized BA -$115, 
 
 Paper book at the bid: open **-$4,425** on 9 positions, plus realized BA -$115, LVS +$52, CMG -$123 = **-$4,611** on $18,438 ever deployed (-25.0%). Today lost **$1,270**: BURL -$450 (stock -2.0%, and the closing spread opened to 28% of mid, so the bid overstates it), TMUS -$260, AVGO -$165, APP -$140 (closing spread 34% of mid again), FSLR -$100, NRG -$80, BABA -$70, CAVA -$30; MSTR +$25. **TMUS fell 7.7% ($158.79 -> $146.61) with its print five days out** (Wed Oct 28 PM, verified, `actual: null`); the tool's ratings didn't move (27/4/0, low $169), so Rule 4 holds on paper, but the cause is unread (daytime runs don't search) and the stock is now 12.7% under the $165.20 BE against an 8.95% R6 cap. EVENING 1 should read the drop before Tuesday's 3:35pm ramp sell. No Rule 4 floor moved on any of the nine. Next paper ramp deadline: **TMUS Tue Oct 27 3:35pm**, then FSLR Wed Oct 28, MSTR Thu Oct 29.
 
+**Marks (WRAP Mon Dec 7, close, at the bid; quotes 3:59pm ET):**
+
+| Contract | Bid / ask | Stock | Paper P&L at bid | Rule 4 low vs BE | Ramp-sell deadline |
+|---|---|---|---|---|---|
+| GOOGL $200C Mar19 | 91.10 / 93.40 (OI 449, vol 1, IV 50.6%, delta 0.94; spread 2.5% of mid) | **$287.77 (+0.8% vs the official $285.39)**, AH $287.70 | **+$515** | Tool $300 (63/9/0, stamp Nov 7, unchanged) vs $285.95, holds | Tue Feb 2 2027 3:35pm (Q4 Wed Feb 3 PM, `verified: false`, re-pulled) |
+| NOW $70C Mar19 | 18.80 / 19.60 (OI 379, vol 84, IV 65.9%, delta 0.76; spread 4.2% of mid) | **$83.485 (-1.2% vs $84.46)**, AH $83.58 | **-$860** | Tool low $80 (**45/4/1, one Buy added** vs Friday's 44/4/1; stamp still Oct 29) vs $97.40: inferred KeyBanc Sell (Dec 4 EVENING 1 note); a Buy count rising doesn't reopen it | Tue Jan 26 2027 3:35pm (Q4 Wed Jan 27 PM, `verified: false`, re-pulled) |
+| SNPS $400C Jan15 | 29.50 / 33.60 (OI 357, vol 7, IV 58.9%, delta 0.55; spread 13.0% of mid) | **$400.05 (-1.6% vs $406.45)**, AH $396.01 | **-$1,030** | Tool $475 (28/1/0, stamp Nov 24, unchanged) vs $439.80, holds | **Tue Dec 8 3:35pm LASTCALL** (Q4 Tue Dec 8 PM, `verified: true`, `actual: null`, re-pulled) |
+
+Paper book at the bid: open **-$1,375** on 3 positions, plus realized **-$453** (13 closes) = **-$1,828** on $34,143 ever deployed (-5.4%), **+$30 vs Friday's bids** (GOOGL +$310, NOW -$50, SNPS -$230 vs its Friday 31.80 bid). GOOGL closed back over its BE ($287.77 vs $285.95). SNPS spent the day between $395.65 and $402.10 and closed $6.40 down into its own print; tomorrow's LASTCALL sells it at the bid regardless.
+
 **Marks (WRAP Fri Dec 4, close, at the bid; quotes 3:59pm ET):**
 
 | Contract | Bid / ask | Stock | Paper P&L at bid | Rule 4 low vs BE | Ramp-sell deadline |
