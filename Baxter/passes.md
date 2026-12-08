@@ -54,12 +54,12 @@ Each entry lists the specific conditions for "Create New Pitch" and "Stop Watchi
 
 | Contract | Size | Blocked by | Would have paid | Latest bid (date) | P&L at bid | Status |
 |---|---|---|---|---|---|---|
-| TAL $10C Feb19 | real | R7 OI, then R1 (Nov 24) | 0.70 (Nov 23) | 0.45 (Dec 7) | -$25 (-36%) | **re-opened Dec 7** (OI 493, ask 0.60; R7 spread 28.6% is the last gate); print ~Jan 28-29 |
+| TAL $10C Feb19 | real | R7 OI, then R1 (Nov 24) | 0.70 (Nov 23) | 0.60 (Dec 8 close) | -$10 (-14%) | **BOUGHT Dec 8 @ $0.70** (real money, see positions.md); row closed |
 | NIO $3C Dec18 | real | R6 at the ask + floor dating, then R2 (Nov 17) | 0.39 | 0.02 (Dec 3) | -$37 (-95%) | print done Dec 1; FINAL at expiry |
-| AVAV $100C Jan15 | paper | floor dating (dropped Dec 2) | 12.90 (Nov 30) | 15.90 (Dec 3) | +$300 (+23%) | ramp sell would be Tue Dec 8 3:35pm; mark then = FINAL |
-| CHWY $17.5C Jan15 | paper | floor dating (dropped Dec 2) | 2.88 (Dec 1) | 2.76 (Dec 3, wide book; mark 3.53) | -$12 (+$65 at mark) | ramp sell would be Tue Dec 8 3:35pm; mark then = FINAL |
+| AVAV $100C Jan15 | paper | floor dating (dropped Dec 2) | 12.90 (Nov 30) | 10.50 (Dec 8 close, stock $104.67) | -$240 (-19%) | **FINAL** at the ramp sell. Printed Dec 8 PM (beat), AH ~$120.90: holding through would have been ~+$800 |
+| CHWY $17.5C Jan15 | paper | floor dating (dropped Dec 2) | 2.88 (Dec 1) | 3.45 (Dec 8 close, stock $20.575) | +$57 (+20%) | **FINAL** at the ramp sell (prints Dec 9) |
 
-**Running tally (Dec 3):** real-money blocks +$72 saved. Floor-dating gate: -$300 forgone on paper (AVAV), CHWY flat. One case is not a pattern.
+**Running tally (Dec 8, FINAL marks):** real-money blocks: NIO +$37 saved; TAL was eventually bought (Dec 8). Floor-dating gate at the ramp sell: AVAV +$240 saved, CHWY -$57 forgone, **net +$183**. Note for the sweep: AVAV's print-through would have paid ~+$800 (same night as paper SNPS, see `week-09/research/screening_log_dec08_evening1.md` section 5); that is a ramp-rule data point, not a gate one.
 
 ---
 
