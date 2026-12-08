@@ -1,6 +1,8 @@
 # TAL $10C Feb19 2027: RESEARCH FILE (real-money doc, GATED)
 *Mon Nov 23, 2026, 8:00pm ET (VM EVENING 2). All numbers pulled this run. Option quotes are Monday's 3:59pm closing quotes; the stock is Monday's official close.*
 
+**Status update, Tue Dec 8 ~10:36am ET (MIDDAY): EVERY GATE OPEN ON LIVE NUMBERS (addendum E). Spread 15.4% (0.60 / 0.70), OI 493, ask 0.70 under the $0.716 line, R6 +9.97% at the ask. Buy 1.**
+
 **Status update, Mon Dec 7 6:00pm ET (EVENING 1): RE-OPENED (addendum D).** Close $9.40 (R1 0.115), OI 493, ask 0.60 under the $0.716 line, R6 +12.8% vs 14.0%. **One gate left: R7 spread, 28.6% at the close (needs <= 25%).** OPEN Tue Dec 8 re-checks live and writes addendum E before any order.
 
 **Status update, Mon Nov 23 10:00pm ET (EVENING 3): floor gate MET (addendum A below). One gate left: R7 OI (177 at Monday's close, needs 250).** A buy still needs the OPEN-run live addendum (gate list at the bottom), committed before the order.
@@ -163,6 +165,32 @@ Contract: TAL $10C Feb19 `447f04ca-cc3c-40fe-9313-399d0d116910`, IV 43.9%, delta
 **What OPEN (Tue Dec 8) has to do before any order:** re-pull the stock, the contract quote, ratings and earnings; write addendum E with every row above re-passed on those live numbers (**spread <= 25% of mid**, ask <= that day's R5 line on that day's spendable, R6 needed move <= 14.0%, R1 <= 0.25, R2 unchanged, ratings 15/3/0 low $11.50 or better); commit and push it; then review_option_order, buy 1 at mid, step toward the ask at most twice, never above the line. If the spread is wide at OPEN, every MIDDAY run re-checks it (the Nov 24 spread was 19% at 3:35pm).
 
 **Source (addendum D search):** [TipRanks/The Fly, BofA $12.50](https://www.tipranks.com/news/the-fly/tal-education-price-target-lowered-to-12-50-from-14-90-at-bofa), [stockanalysis.com ratings](https://stockanalysis.com/stocks/tal/ratings/) (not read; no browser).
+
+## ADDENDUM E (Tue Dec 8, MIDDAY, ~10:36am ET): EVERY RULE RE-PASSES LIVE. THE SPREAD CAME IN TO 15.4%. BUY 1.
+
+*All Robinhood numbers pulled this run, 15:35-15:36 UTC. No web searches (daytime run).*
+
+**Live book:** TAL $10C Feb19 `447f04ca-cc3c-40fe-9313-399d0d116910` **0.60 x 72 / 0.70 x 242**, mark 0.65, OI **493**, vol 27, IV 42.1%, delta 0.50, quote stamped 15:35:24 UTC. Stock **$9.73** last (9.73 / 9.74), +3.5% vs Monday's $9.40 close. At OPEN (9:35) the book was 0.30 / 0.90; it has since settled.
+
+| Rule | Live, Tue Dec 8 ~10:36am ET | Result |
+|---|---|---|
+| R1 | $9.73 on the $8.95 (Jun 25) - $12.86 (Oct 9) closing range = **0.199** (line $9.93) | PASS |
+| R2 | FQ3 **Thu Jan 28 2027 AM, `verified: false`**, `actual: null` (unchanged); LY Jan 29 2026 AM verified. Later date + 21 = Feb 19 = expiry. 6-K filer, both dates present. Last reported quarter is FQ2 (Oct 29), so this quarter is unspent. | PASS, zero days of cushion (unchanged) |
+| R3 | **15 / 3 / 0** (unchanged, stamp 2026-11-01T21:58Z) | PASS |
+| R4 | Low **$11.50**, stamp Nov 1 (unchanged) vs BE **$10.65 at mid / $10.70 at the ask**: $0.80-0.85 over. MS $12 Overweight (event-dated after Oct 29) is 40 days old. Bearxter's addendum D condition (lower low, new stamp, or Buy count drop = no buy): none happened. | PASS |
+| R5 | Line 10% x $715.96 / 100 = **$0.716**. Ask **0.70**, mid 0.65. $1.00 lock also clear. | PASS ($0.016 of room at the ask) |
+| R6 | BE at the ask $10.70 / $9.73 = **+9.97%**; at mid $10.65 = +9.46%. Cap **14.0%** (median 9.3%, same five prints). | PASS |
+| R7 | OI **493** (>= 250). Spread 0.10 on a 0.65 mid = **15.4%** (<= 25%). | PASS |
+
+**Hard limits:** cost <= $70 vs 20% of fund $143.19 (HL7); deployed $70 vs 60% $429.58 (HL8); 0 of 5 positions (HL9); 0 today, week of Dec 7 0 of 3 (HL10); not averaging down (HL11); spendable $715.96, unsettled $0.00 (HL12). Breaker line $504.51, fund $715.96: not tripped. Sweep counter 2 of 5.
+
+**Conviction:** 3.5/5, low end (unchanged: revisions unverified, R2 on the line, floor dating the weaker kind). The Nov 23 meeting and addendum D's re-run stand; Bearxter's objections were answered by gates, and every gate is now open on live numbers.
+
+**Sizing:** Tab 3 / Rule 5 on reserve $715.96: 1 contract (tier top $71.60; one contract at <= $0.70 = $70, 9.8% of reserve).
+
+**Order plan:** review_option_order, then buy 1 limit at mid **$0.65** GFD; if unfilled after about a minute, step to $0.67, then $0.70. Never above $0.70 (under the $0.716 line). Unfilled at the end of the run = cancel.
+
+**Exit plan (unchanged):** ramp sell **Wed Jan 27 2027 3:35pm ET** (moves when TAL announces; an announced date after Jan 29 fails R2 and sells next run). Single contract: GTC limit sell at **2.5x the fill**, placed after the fill; at +150% with > 7 days to the print, written hold-vs-sell EV, default sell. Pre-earnings target: stock at ~$12 (MS's dated Buy target) = written exit evaluation. Rule 4 exit: tool low or any dated Buy target under BE = same-day exit. Never into expiry: last sale Thu Feb 18 2027. Watch triggers: +150 / -50 / underlying >= $12.00 / -8% day.
 
 ## GLOSSARY
 
