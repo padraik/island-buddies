@@ -103,6 +103,7 @@ Protocol: every time a position closes, the same edit that logs the close in thi
 
 **Fact check (MIDDAY Wed Dec 9, 11:35am ET):** TAL **$9.77** (16:35 UTC, +0.2% vs $9.75 close; book 9.76 / 9.77). $10C **0.65 / 0.80** (mid 0.725, OI 521, IV 45.9%, volume 7). FQ3 Thu Jan 28 2027 AM `verified: false`, `actual: null`: unchanged. 15/3/0, low $11.50 (stamp Nov 1) vs BE $10.70: Rule 4 holds. Tab 4: nothing fires. GTC `6b18244a` $1.75 `confirmed` `gtc`.
 **Fact check (MIDDAY Wed Dec 9, 12:35pm ET):** TAL **$9.72** (17:35 UTC, -0.3% vs $9.75 close; book 9.71 / 9.72). $10C **0.60 / 0.70** (mid 0.65, OI 521, IV 42.8%, volume 7). FQ3 Thu Jan 28 2027 AM `verified: false`, `actual: null`: unchanged. 15/3/0, low $11.50 (stamp Nov 1) vs BE $10.70: Rule 4 holds. Tab 4: nothing fires. GTC `6b18244a` $1.75 `confirmed` `gtc`.
+**Fact check (MIDDAY Wed Dec 9, 1:35pm ET):** TAL **$9.695** (18:35 UTC, -0.6% vs $9.75 close; book 9.69 / 9.70). $10C **0.60 / 0.65** (mid 0.625, OI 521, IV 42.3%, volume 7). FQ3 Thu Jan 28 2027 AM `verified: false`, `actual: null`: unchanged. 15/3/0, low $11.50 (stamp Nov 1) vs BE $10.70: Rule 4 holds. Tab 4: nothing fires. GTC `6b18244a` $1.75 `confirmed` `gtc`.
 
 **Fact check (MIDDAY Wed Dec 9, 10:35am ET):** TAL **$9.85** (15:35 UTC, +1.0% vs $9.75 close; book 9.85 / 9.86). $10C **0.65 / 0.90** (mid 0.775, OI 521, IV 46.4%, volume 7). FQ3 Thu Jan 28 2027 AM `verified: false`, `actual: null`: unchanged. 15/3/0, low $11.50 (stamp Nov 1) vs BE $10.70: Rule 4 holds. Tab 4: nothing fires. GTC `6b18244a` $1.75 `confirmed` `gtc`.
 
