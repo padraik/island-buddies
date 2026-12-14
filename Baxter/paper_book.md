@@ -225,6 +225,15 @@ Paper book at the bid: open **-$3,155** on 9 positions, plus realized BA -$115, 
 
 Paper book at the bid: open **-$4,425** on 9 positions, plus realized BA -$115, LVS +$52, CMG -$123 = **-$4,611** on $18,438 ever deployed (-25.0%). Today lost **$1,270**: BURL -$450 (stock -2.0%, and the closing spread opened to 28% of mid, so the bid overstates it), TMUS -$260, AVGO -$165, APP -$140 (closing spread 34% of mid again), FSLR -$100, NRG -$80, BABA -$70, CAVA -$30; MSTR +$25. **TMUS fell 7.7% ($158.79 -> $146.61) with its print five days out** (Wed Oct 28 PM, verified, `actual: null`); the tool's ratings didn't move (27/4/0, low $169), so Rule 4 holds on paper, but the cause is unread (daytime runs don't search) and the stock is now 12.7% under the $165.20 BE against an 8.95% R6 cap. EVENING 1 should read the drop before Tuesday's 3:35pm ramp sell. No Rule 4 floor moved on any of the nine. Next paper ramp deadline: **TMUS Tue Oct 27 3:35pm**, then FSLR Wed Oct 28, MSTR Thu Oct 29.
 
+**Marks (WRAP Mon Dec 14, close, at the bid; quotes 3:59pm ET):**
+
+| Contract | Bid / ask | Stock | Paper P&L at bid | Rule 4 low vs BE | Ramp-sell deadline |
+|---|---|---|---|---|---|
+| GOOGL $200C Mar19 | 71.25 / 74.35 (OI 458, vol 203, IV 48.5%, delta 0.91; spread 4.3% of mid) | **$266.60 (-0.8% vs the official $268.85)**, AH $267.74 | **-$1,470** | Tool $300 (63/10/0, stamp Nov 7, unchanged) vs $285.95, holds | Tue Feb 2 2027 3:35pm (Q4 Wed Feb 3 PM, `verified: false`, re-pulled) |
+| NOW $70C Mar19 | 14.45 / 15.15 (OI 393, vol 38, IV 65.7%, delta 0.70; spread 4.7% of mid) | **$78.00 (+3.2% vs the official $75.55)**, AH $78.02 | **-$1,295** | Tool low $80 (**46/3/1**, was 45/4/1; stamp still Oct 29) vs $97.40: the inferred KeyBanc Sell, not a Buy floor, nothing fires | Tue Jan 26 2027 3:35pm (Q4 Wed Jan 27 PM, `verified: false`, re-pulled) |
+
+Paper book at the bid: open **-$2,765** on 2 positions, plus realized **-$983** (14 closes) = **-$3,748** on $34,143 ever deployed (-11.0%), **-$125 vs Friday's bids** (GOOGL -$275, NOW +$150). GOOGL is $19.35 under its BE. NOW bounced back over $78 after the two-day 10% drop, still $19.40 under BE with $8.00 intrinsic. NOW's counts moved one Hold to Buy (46/3/1) with the low and stamp unchanged; that's not a Rule 4 event, but the evening can look at who upgraded. No date moved on either. Next paper deadline: NOW's Jan 26 2027 ramp sell.
+
 **Marks (WRAP Fri Dec 11, close, at the bid; quotes 3:59pm ET):**
 
 | Contract | Bid / ask | Stock | Paper P&L at bid | Rule 4 low vs BE | Ramp-sell deadline |
