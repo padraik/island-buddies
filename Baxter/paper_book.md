@@ -234,6 +234,8 @@ Paper book at the bid: open **-$4,425** on 9 positions, plus realized BA -$115, 
 
 Paper book at the bid: open **-$2,925** on 2 positions, plus realized **-$983** (14 closes) = **-$3,908** on $34,143 ever deployed (-11.4%), **+$230 vs Tuesday's bids** (GOOGL +$330, NOW -$100). GOOGL is $20.06 under its BE. NOW is $21.50 under BE with $5.90 intrinsic. No date or count moved on either (earnings dates not re-pulled at this WRAP; ratings re-pulled). Next paper deadline: NOW's Jan 26 2027 ramp sell.
 
+*EVENING 1 (Wed Dec 16, 6pm) note: one search on NOW's $70 tool low. **Unresolved:** no result names a $70 target. Found: Canaccord cut to $105 from $145 on Dec 14, Buy kept (over BE $97.40); a KeyBanc downgrade to Underweight with a $77 target (article date unclear, possibly last year's). Tool re-pulled tonight: 46/3/1, low $70, mean $152.24, stamp Oct 29, all unchanged since PREMARKET. Best read is still the one Sell's target, so no Buy floor is shown under BE; nothing fires on paper. Medium-low confidence: the tool doesn't name the analyst behind its low, and one search can't settle it. Next: if the counts move, or the low drops again, spend Saturday's search on it.*
+
 **Marks (WRAP Tue Dec 15, close, at the bid; quotes 3:59pm ET):**
 
 | Contract | Bid / ask | Stock | Paper P&L at bid | Rule 4 low vs BE | Ramp-sell deadline |
